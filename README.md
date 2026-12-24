@@ -1,63 +1,49 @@
-BEATSYNC ETS2 - PROBLEMI E CORREZIONI DI TUTTE LE VERSIONI
+# BeatSync ETS2 (Alpha 2.1)
 
-Nota: le modifiche dalla 1.1 in poi non sono state compilate né provate
-durante lo sviluppo. "Corretto" vuol dire corretto nel codice, da verificare in gioco.
+Windows app that makes your Euro Truck Simulator 2 truck lights react to music by simulating key presses.
+English by default, Italian available from the **Language** box.
 
-ALPHA 0.1 (C++) e 0.2 (C#)
-I sorgenti non sono stati caricati in questa chat. Dal confronto che hai incollato:
-- 0.1: niente interfaccia, niente configurazione tasti, bassi e beat solo di base.
-- 0.2: rilevamento beat parziale, impostazioni non salvate, AUX e supplementari non separati.
+**Bugs and more info / Bug e informazioni:** https://discord.gg/mfXSy4tjNv
 
-ALPHA 1.0
-Problemi:
-- Non si compilava (errore CS0266 alla riga 385: uint al posto di int).
-- Invio tasti con struttura di dimensione sbagliata: i tasti molto probabilmente non arrivavano.
-- Impostazioni salvate in parte sovrascritte al riavvio.
+All versions were tested in game by the author.
 
-ALPHA 1.1
-Corretto: i tre problemi della 1.0.
-Aggiunto: modalità bassi/beat, scelta dispositivo audio, STOP e tasto Pausa.
-Problemi rimasti: seguiva soprattutto i bassi; le note lunghe non tenevano la luce accesa.
+## How to install
+1. Install the [.NET 8 SDK (x64)](https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-win-x64.exe).
+2. Download the ZIP and extract it.
+3. Double-click `Avvia-build.bat` (no PowerShell commands needed).
+4. Open `BeatSyncETS2\bin\Release\net8.0-windows\win-x64\publish` and run `BeatSyncETS2.exe`.
+5. Click each key box and press the key you use in ETS2. No keys are preset; yours are saved.
+6. Start with lights off, click **START BEATSYNC** and go back to the game. Press `Pause` to stop.
 
-ALPHA 1.2
-Aggiunto: "Segui la canzone" (luce accesa sulle note lunghe, lampi sui colpi).
-Problema: non seguiva tutta la canzone, troppo lenta.
+## Installazione (italiano)
+1. Installa il [.NET 8 SDK (x64)](https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-win-x64.exe).
+2. Scarica lo ZIP ed estrailo.
+3. Fai doppio clic su `Avvia-build.bat` (nessun comando PowerShell).
+4. Apri `BeatSyncETS2\bin\Release\net8.0-windows\win-x64\publish` e avvia `BeatSyncETS2.exe`.
+5. Clicca ogni campo e premi il tasto che usi in ETS2. Non ci sono tasti preimpostati; i tuoi vengono salvati.
+6. Parti con le luci spente, premi **AVVIA BEATSYNC** e torna in gioco. Premi `Pausa` per fermare.
 
-ALPHA 1.3
-Migliorato: controllo del suono ogni 10 ms, meno ritardo, bassi separati dal resto.
+## Version history
+| Version | Changes |
+|---|---|
+| 0.1 (C++) | No interface or key settings, basic bass and beat detection |
+| 0.2 (C#) | Partial beat detection, settings not saved |
+| 1.0 | Had a build error (CS0266), keys likely not sent, settings partly overwritten |
+| 1.1 | Fixed the 1.0 issues; added bass/beat modes, audio device, STOP and Pause key |
+| 1.2 | Added "Follow the song"; it was too slow |
+| 1.3 | Faster detection, bass analysed separately |
+| 1.4 | Intermediate: audio reconnects automatically; hazards did not follow the beat |
+| 1.5 | Indicators and hazards on the beat, high beam flash and lights on bass |
+| 1.6 | Always starts in "Follow the song"; status messages |
+| 1.7 | Fixed stuck high beam and light sequence |
+| 1.8 | Hazards turn off by themselves |
+| 1.9 | Hazard key moved from `X` to `=` (HaulMP radio conflict) |
+| 2.0 | English and Italian interface |
+| 2.1 | No preset keys: each user sets and saves their own |
 
-ALPHA 1.4 (versione intermedia)
-Riapertura automatica dell'audio e quattro frecce legate ai fari.
-Problema: le frecce non seguivano il beat.
+## Still to do
+- Capture Spotify only (it currently hears the whole selected audio device)
+- TruckersMP and Convoy profiles
+- New graphics
 
-ALPHA 1.5
-Aggiunto: Z e C sul beat, quattro frecce ogni 8 colpi, F sui bassi, J sui bassi forti.
-Problema: poteva restare la vecchia modalità salvata dalla 1.1.
-
-ALPHA 1.6
-Corretto: parte sempre in "Segui la canzone"; pausa tra una freccia e l'altra.
-Aggiunto: messaggi di controllo sotto la barra audio.
-
-ALPHA 1.7
-Problema: l'abbagliante si bloccava; sequenza delle luci con J sbagliata.
-Corretto: mai più abbagliante fisso (K); F rilasciato dopo circa 2 secondi;
-J 1 volta = luci basse sempre accese, ancora 1 volta = luci normali.
-
-ALPHA 1.8
-Problema: le quattro frecce restavano accese e coprivano Z e C.
-Corretto: le frecce si spengono da sole.
-
-ALPHA 1.9 (ultima)
-Problema: il tasto X dava fastidio con la radio di HaulMP.
-Corretto: quattro frecce sul tasto "=".
-
-ANCORA DA FARE O DA VERIFICARE
-- Compilare e provare la 1.9 in gioco.
-- Ascoltare solo Spotify (per ora ascolta tutto il dispositivo audio scelto).
-- Profili TruckersMP e Convoy.
-- Grafica nuova.
-- Controllare se il server permette le macro per le luci.
-
-PRIMA DI AVVIARE
-Parti con luci e frecce spente. Premi Pausa nel gioco per fermare tutto.
-Tasti: Z, C, =, F, J.
+**Check your multiplayer server rules before using light macros.**
