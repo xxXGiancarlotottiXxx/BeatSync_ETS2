@@ -47,3 +47,29 @@ All versions were tested in game by the author.
 - New graphics
 
 **Check your multiplayer server rules before using light macros.**
+
+---
+
+## 🆕 Alpha 2.2: first official release
+
+### Lights
+- Bass hits fire high beams, light horn, hazards, beacon and interior lights together
+- Turn indicators follow vocals and melody
+- More responsive bass detection
+- New keys: High beam `K`, Beacon `O`, Interior lights `-`, Light horn `F` (preset)
+
+### Player (Full edition only)
+- Built-in MP3 / MP4 player with seek and volume
+- Synced `.lrc` lyrics that drive the indicators
+
+### App
+- **Full** edition (16 GB RAM or more) and **Lite** edition (less than 16 GB RAM, no player)
+- Music source selector with your open apps (it filters when lights react, but still hears the whole device)
+- Light and dark theme, new logo and app icon
+- New languages: German, Slovenian, Croatian, Serbian, Bosnian, Albanian, Macedonian, Bulgarian, Greek, Romanian, French, Spanish, Portuguese, Dutch, Polish, Czech, Slovak, Hungarian, Turkish, Ukrainian (partial translations)
+
+### New install steps (replace steps 3 and 4 above)
+- Double-click the `create Full...bat` or `create Lite...bat` file (the first build needs internet)
+- Run `dist\Full\BeatSyncETS2.exe` or `dist\Lite\BeatSyncETS2_Lite.exe`
+
+⚠️ **Before using the app, check your server's rules. You use it at your own risk.**
